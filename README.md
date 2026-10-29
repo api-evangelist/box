@@ -1,4 +1,4 @@
-# Box (box)
+# Box
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,566 +66,301 @@
 
 Box is a cloud content management and file sharing service for businesses. Box provides a secure platform for storing, managing, and sharing files and content, with features for collaboration, workflow automation, and integration with other business applications.
 
-**URL:** [Visit APIs.json URL](https://raw.githubusercontent.com/apis-json/artisanal/main/apis/box.yml)
+**Areas:** Cloud Storage · Collaboration · Content Management · Documents · Enterprise · File Sharing · Box · Storage
+
+## Box on APIs.io
+
+Everything profiled for Box is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/box/](https://apis.io/providers/box/)** — or go straight to one of the APIs or properties below.
+
+### APIs (68)
+
+- [Box Authorization API](https://apis.io/apis/box/box-authorization-api/) — A set of endpoints used to manage user authorization process.
+- [Box Classifications API](https://apis.io/apis/box/box-classifications-api/) — Classification labels are used for content that is sensitive or under security restrictions.
+- [Box Classifications on Files API](https://apis.io/apis/box/box-classifications-on-files-api/) — Classification labels are used for files that are sensitive or under security restrictions.
+- [Box Classifications on Folders API](https://apis.io/apis/box/box-classifications-on-folders-api/) — Classification labels are used for folders that are sensitive or under security restrictions.
+- [Box Collaborations API](https://apis.io/apis/box/box-collaborations-api/) — Collaborations define access permissions for users and groups to files and folders, similar to access control lists.
+- [Box Collaborations (List) API](https://apis.io/apis/box/box-collaborations-list-api/) — A set of endpoints used to retrieve file, folder, pending, and group collaborations.
+- [Box Collections API](https://apis.io/apis/box/box-collections-api/) — Collections are a way to group files, folders, and web links without putting them all into a folder.
+- [Box Comments API](https://apis.io/apis/box/box-comments-api/) — Comments are messages generated users on files, allowing users to collaborate on a file, discussing any feedback they might have on the content.
+- [Box Device Pinners API](https://apis.io/apis/box/box-device-pinners-api/) — Device pinners allow enterprises to control what devices can use native Box applications.
+- [Box Domain Restrictions for Collaborations API](https://apis.io/apis/box/box-domain-restrictions-for-collaborations-api/) — A set of endpoints that manage domains for which users can collaborate with files and folders in an enterprise.
+- [Box Domain Restrictions (User Exemptions) API](https://apis.io/apis/box/box-domain-restrictions-user-exemptions-api/) — A set of endpoints that allow exempting users from restrictions imposed by the list of allowed collaboration domains for a specific enterprise.
+- [Box Downloads API](https://apis.io/apis/box/box-downloads-api/) — Downloads allow saving files to the application's server, or directly by the end user in a browser.
+- [Box Email Aliases API](https://apis.io/apis/box/box-email-aliases-api/) — Email aliases provide a list of emails additional to the user's primary login email.
+- [Box Events API](https://apis.io/apis/box/box-events-api/) — Events provide a way for an application to subscribe to any actions performed by any user, users, or service in an enterprise.
+- [Box File Requests API](https://apis.io/apis/box/box-file-requests-api/) — File Requests provide a fast and secure way to request files and associated metadata from anyone. Users can create new file requests based on an existing…
+- [Box File Version Legal Holds API](https://apis.io/apis/box/box-file-version-legal-holds-api/) — A legal hold is a process that an enterprise can use to preserve all forms of potentially relevant information when litigation is pending or reasonably…
+- [Box File Version Retentions API](https://apis.io/apis/box/box-file-version-retentions-api/) — A retention policy blocks permanent deletion of content for a specified amount of time. A file version retention is a record for a retained file.
+- [Box File Versions API](https://apis.io/apis/box/box-file-versions-api/) — A set of endpoints used to manage specific versions of a file.
+- [Box Files API](https://apis.io/apis/box/box-files-api/) — Files, together with Folders, are at the core of the Box API. Files can be uploaded and downloaded, as well as hold important metadata information about the…
+- [Box Folder Locks API](https://apis.io/apis/box/box-folder-locks-api/) — Folder locks define access restrictions placed by folder owners to prevent specific folders from being moved or deleted.
+- [Box Folders API](https://apis.io/apis/box/box-folders-api/) — Folders, together with Files, are at the core of the Box API. Folders can be uploaded and downloaded, as well as hold important metadata information about…
+- [Box Group Memberships API](https://apis.io/apis/box/box-group-memberships-api/) — Group memberships signify that a user is a part of the group.
+- [Box Groups API](https://apis.io/apis/box/box-groups-api/) — Groups created in an enterprise.
+- [Box Integration Mappings API](https://apis.io/apis/box/box-integration-mappings-api/) — Integration Mappings allow the users to manage where content from partner apps is stored in Box.
+- [Box Invites API](https://apis.io/apis/box/box-invites-api/) — Invites are used to invite the user to an enterprise.
+- [Box Legal Hold Policies API](https://apis.io/apis/box/box-legal-hold-policies-api/) — A legal hold is a process that an enterprise can use to preserve all forms of potentially relevant information when litigation is pending or reasonably…
+- [Box Legal Hold Policy Assignments API](https://apis.io/apis/box/box-legal-hold-policy-assignments-api/) — A Legal Hold Policy Assignment is a relation between a policy and custodian. In this case, as custodian can be a user, folder, file, or file version.
+- [Box Metadata Cascade Policies API](https://apis.io/apis/box/box-metadata-cascade-policies-api/) — A metadata cascade policy describes how metadata instances applied to a folder should be applied to any item within that folder.
+- [Box Metadata Instances (Files) API](https://apis.io/apis/box/box-metadata-instances-files-api/) — A metadata instance describes the relation between a template and a file, including the values that are assigned for every field.
+- [Box Metadata Instances (Folders) API](https://apis.io/apis/box/box-metadata-instances-folders-api/) — A metadata instance describes the relation between a template and a folder, including the values that are assigned for every field.
+- [Box Metadata Templates API](https://apis.io/apis/box/box-metadata-templates-api/) — A metadata template describes a reusable set of key/value pairs that can be assigned to a file.
+- [Box Recent Items API](https://apis.io/apis/box/box-recent-items-api/) — Recent items represent items such as files or folders that the user accessed recently.
+- [Box Retention Policies API](https://apis.io/apis/box/box-retention-policies-api/) — A retention policy blocks permanent deletion of content for a specified amount of time. Admins can create retention policies and then assign them to…
+- [Box Retention Policy Assignments API](https://apis.io/apis/box/box-retention-policy-assignments-api/) — A Retention Policy Assignment is a relation between a policy and folder or enterprise. Creating an assignment puts a retention on all the file versions that…
+- [Box Search API](https://apis.io/apis/box/box-search-api/) — The Box API provides a way to find content in Box using full-text search queries.
+- [Box Session Termination API](https://apis.io/apis/box/box-session-termination-api/) — Session termination API is used to validate the roles and permissions of the group, and creates asynchronous jobs to terminate the group's sessions.
+- [Box Shared Links (Files) API](https://apis.io/apis/box/box-shared-links-files-api/) — Files shared links are URLs that are generated for files stored in Box, which provide direct, read-only access to the resource.
+- [Box Shared Links (Folders) API](https://apis.io/apis/box/box-shared-links-folders-api/) — Folders shared links are URLs that are generated for folders stored in Box, which provide direct, read-only access to the resource.
+- [Box Shared Links (Web Links) API](https://apis.io/apis/box/box-shared-links-web-links-api/) — Web links for files are URLs that are generated for web links in Box, which provide direct, read-only access to the resource.
+- [Box Shield Information Barrier Reports API](https://apis.io/apis/box/box-shield-information-barrier-reports-api/) — Shield information barrier reports contain information on what existing collaborations will be removed permanently when the information barrier is enabled.
+- [Box Shield Information Barrier Segment Members API](https://apis.io/apis/box/box-shield-information-barrier-segment-members-api/) — Shield information barrier segment member represents a user that is assigned to a specific segment.
+- [Box Shield Information Barrier Segment Restrictions API](https://apis.io/apis/box/box-shield-information-barrier-segment-restrictions-api/) — Shield information barrier segment restriction is an access restriction based on the content (file or folder) owner.
+- [Box Shield Information Barrier Segments API](https://apis.io/apis/box/box-shield-information-barrier-segments-api/) — Shield information barrier segment represents a defined group of users. A user can be a member of only one segment, which makes segments different from groups.
+- [Box Shield Information Barriers API](https://apis.io/apis/box/box-shield-information-barriers-api/) — Shield information barrier in Box defines an ethical wall. An ethical wall is a mechanism that prevents exchanges or communication that could lead to…
+- [Box Sign Requests API](https://apis.io/apis/box/box-sign-requests-api/) — Sign requests are used to submit a file for signature.
+- [Box Sign Templates API](https://apis.io/apis/box/box-sign-templates-api/) — Sign templates allow you to use a predefined Box Sign template when creating a sign request. The template includes placeholders that are automatically…
+- [Box Skills API](https://apis.io/apis/box/box-skills-api/) — Box Skills are designed to allow custom processing of files uploaded to Box, with the intent of enhancing the underlying metadata of the file.
+- [Box Standard and Zones Storage Policies API](https://apis.io/apis/box/box-standard-and-zones-storage-policies-api/) — Storage policy assignment represents the storage zone for items in a given enterprise.
+- [Box Standard and Zones Storage Policy Assignments API](https://apis.io/apis/box/box-standard-and-zones-storage-policy-assignments-api/) — Storage policy assignment represents the relation between storage zone and the assigned item (for example a file stored in a specific zone).
+- [Box Task Assignments API](https://apis.io/apis/box/box-task-assignments-api/) — A task assignment defines which task is assigned to which user to complete.
+- [Box Tasks API](https://apis.io/apis/box/box-tasks-api/) — Tasks allow users to request collaborators on a file to review a file or complete a piece of work. Tasks can be used by developers to create file-centric…
+- [Box Terms of Service API](https://apis.io/apis/box/box-terms-of-service-api/) — A set of endpoints used to manage terms of service agreements.
+- [Box Terms of Service User Statuses API](https://apis.io/apis/box/box-terms-of-service-user-statuses-api/) — A set of endpoints used to manage the status of terms of service for a particular user.
+- [Box Transfer Folders API](https://apis.io/apis/box/box-transfer-folders-api/) — API designed to move all of the items (files, folders and workflows) owned by a user into another user's account.
+- [Box Trashed Files API](https://apis.io/apis/box/box-trashed-files-api/) — Files that were deleted and are in trash.
+- [Box Trashed Folders API](https://apis.io/apis/box/box-trashed-folders-api/) — Folders that were deleted and are in trash.
+- [Box Trashed Items API](https://apis.io/apis/box/box-trashed-items-api/) — Items that were deleted and are in trash.
+- [Box Trashed Web Links API](https://apis.io/apis/box/box-trashed-web-links-api/) — Web links that were deleted and are in trash.
+- [Box Uploads API](https://apis.io/apis/box/box-uploads-api/) — The direct file upload API supports files up to 50MB in size and sends all the binary data to the Box API in 1 API request.
+- [Box Uploads (Chunked) API](https://apis.io/apis/box/box-uploads-chunked-api/) — The chunked upload endpoints support files from 20MB in size and allow an application to upload the file in parts, allowing for more control to catch any…
+- [Box User Avatars API](https://apis.io/apis/box/box-user-avatars-api/) — User avatars are JPG or PNG files uploaded to Box to represent the user image. They are then displayed in the user account.
+- [Box Users API](https://apis.io/apis/box/box-users-api/) — Box API supports a variety of users, ranging from real employees logging in with their Managed User account, to applications using App Users to drive…
+- [Box Watermarks (Files) API](https://apis.io/apis/box/box-watermarks-files-api/) — A watermark is a semi-transparent overlay on an embedded file preview that displays a viewer's email address or user ID and the time of access over the file.
+- [Box Watermarks (Folders) API](https://apis.io/apis/box/box-watermarks-folders-api/) — A watermark is a semi-transparent overlay on an embedded folder preview that displays a viewer's email address or user ID and the time of access over the…
+- [Box Web Links API](https://apis.io/apis/box/box-web-links-api/) — Web links are objects that point to URLs. These objects are also known as bookmarks within the Box web application.
+- [Box Webhooks API](https://apis.io/apis/box/box-webhooks-api/) — Webhooks allow you to monitor Box content for events, and receive notifications to a URL of your choice when they occur. For example, a workflow may include…
+- [Box Workflows API](https://apis.io/apis/box/box-workflows-api/) — Box Relay Workflows are objects that represent a named collection of flows.
+- [Box Zip Downloads API](https://apis.io/apis/box/box-zip-downloads-api/) — Zip downloads represent a successful request to create a ZIP archive with files and folders.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### GraphQL (1)
+
+GraphQL schemas.
+
+- [Moved to /providers/box/](https://apis.io/graphqls/box/box-graphql/)
+
+#### MCP servers (2)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [box](https://apis.io/servers/box/box/)
+- [MCP Server](https://apis.io/servers/box/mcp-server/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Box Agentic Access](https://apis.io/agentic-access/box/box-agentic-access/)
+
+#### JSON Schema (197)
+
+The data models the API reads and writes.
+
+- [Access token](https://apis.io/schemas/box/box-accesstoken/)
+- [Classification](https://apis.io/schemas/box/box-classification/)
+- [Classification Template](https://apis.io/schemas/box/box-classificationtemplate/)
+- [Client error](https://apis.io/schemas/box/box-clienterror/)
+- [Collaboration](https://apis.io/schemas/box/box-collaboration/)
+- [Allowed collaboration domains](https://apis.io/schemas/box/box-collaborationallowlistentries/)
+- [Allowed collaboration domain](https://apis.io/schemas/box/box-collaborationallowlistentry/)
+- [Allowed collaboration domains user exemption](https://apis.io/schemas/box/box-collaborationallowlistexempttarget/)
+- [Allowed collaboration domains user exemptions](https://apis.io/schemas/box/box-collaborationallowlistexempttargets/)
+- [Collaborations](https://apis.io/schemas/box/box-collaborations/)
+- [Collection](https://apis.io/schemas/box/box-collection/)
+- [Collections](https://apis.io/schemas/box/box-collections/)
+- [Comment](https://apis.io/schemas/box/box-comment/)
+- [Comment (Base)](https://apis.io/schemas/box/box-comment-base/)
+- [Comment (Full)](https://apis.io/schemas/box/box-comment-full/)
+- [Comments](https://apis.io/schemas/box/box-comments/)
+- [Conflict error](https://apis.io/schemas/box/box-conflicterror/)
+- [Device pinner](https://apis.io/schemas/box/box-devicepinner/)
+- [Device pinners](https://apis.io/schemas/box/box-devicepinners/)
+- [Email alias](https://apis.io/schemas/box/box-emailalias/)
+- [Email aliases](https://apis.io/schemas/box/box-emailaliases/)
+- [Enterprise (Base)](https://apis.io/schemas/box/box-enterprise-base/)
+- [Event](https://apis.io/schemas/box/box-event/)
+- [Events](https://apis.io/schemas/box/box-events/)
+- [Event source](https://apis.io/schemas/box/box-eventsource/)
+- …and 172 more published on APIs.io
 
-## Scope
+#### JSON Structure (1)
 
-- **Type:** Contract 
-- **Position:** Consuming 
-- **Access:** 3rd-Party 
+Data models expressed in JSON Structure.
 
-## Tags:
+- [Box Structure](https://apis.io/json-structure/box/box-structure/)
 
- - Documents, cloud storage, collaboration, content management, enterprise, file sharing
+#### Vocabulary (1)
 
-## Timestamps
+The provider's domain terms, defined.
 
-- **Created:** 2023/11/09 
-- **Modified:** 2024-12-22 
+- [Box Domain Vocabulary](https://apis.io/vocabularies/box/box-vocabulary/)
 
-## APIs
+#### Examples (13)
 
-### Box Authorize API
-Needs a description
+Example requests and responses.
 
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
+- [Box Get Files Idget Shared Link Example](https://apis.io/examples/box/box-get-files-idget-shared-link-example/)
+- [Box Get Folders Idget Shared Link Example](https://apis.io/examples/box/box-get-folders-idget-shared-link-example/)
+- [Box Get Web Links Idget Shared Link Example](https://apis.io/examples/box/box-get-web-links-idget-shared-link-example/)
+- [Box Post Zip Downloads Example](https://apis.io/examples/box/box-post-zip-downloads-example/)
+- [Box Put Files Idadd Shared Link Example](https://apis.io/examples/box/box-put-files-idadd-shared-link-example/)
+- [Box Put Files Idremove Shared Link Example](https://apis.io/examples/box/box-put-files-idremove-shared-link-example/)
+- [Box Put Files Idupdate Shared Link Example](https://apis.io/examples/box/box-put-files-idupdate-shared-link-example/)
+- [Box Put Folders Idadd Shared Link Example](https://apis.io/examples/box/box-put-folders-idadd-shared-link-example/)
+- [Box Put Folders Idremove Shared Link Example](https://apis.io/examples/box/box-put-folders-idremove-shared-link-example/)
+- [Box Put Folders Idupdate Shared Link Example](https://apis.io/examples/box/box-put-folders-idupdate-shared-link-example/)
+- [Box Put Web Links Idadd Shared Link Example](https://apis.io/examples/box/box-put-web-links-idadd-shared-link-example/)
+- [Box Put Web Links Idremove Shared Link Example](https://apis.io/examples/box/box-put-web-links-idremove-shared-link-example/)
+- [Box Put Web Links Idupdate Shared Link Example](https://apis.io/examples/box/box-put-web-links-idupdate-shared-link-example/)
 
-#### Properties
+#### Collections (162)
 
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/authorize-openapi-original.yml)
+Postman and Open Collection request collections.
 
-### Box Oauth2 API
-Needs a description
+- [Box Authorize Authorization API](https://apis.io/collections/box/open-box-authorization-api/)
+- [Box Authorization Authorize API](https://apis.io/collections/box/open-box-authorize-api/)
+- [Box Authorize Authorization Classifications API](https://apis.io/collections/box/open-box-classifications-api/)
+- [Box Authorize Authorization Classifications on Files API](https://apis.io/collections/box/open-box-classifications-on-files-api/)
+- [Box Authorize Authorization Classifications on Folders API](https://apis.io/collections/box/open-box-classifications-on-folders-api/)
+- [Box Authorize Authorization Collaboration Whitelist Entries API](https://apis.io/collections/box/open-box-collaboration-whitelist-entries-api/)
+- [Box Authorize Authorization Collaboration Whitelist Exempt Targets API](https://apis.io/collections/box/open-box-collaboration-whitelist-exempt-targets-api/)
+- [Box Authorize Authorization Collaborations API](https://apis.io/collections/box/open-box-collaborations-api/)
+- [Box Authorize Authorization Collaborations (List) API](https://apis.io/collections/box/open-box-collaborations-list-api/)
+- [Box Authorize Authorization Collections API](https://apis.io/collections/box/open-box-collections-api/)
+- [Box Authorize Authorization Comments API](https://apis.io/collections/box/open-box-comments-api/)
+- [Box Authorize Authorization Device Pinners API](https://apis.io/collections/box/open-box-device-pinners-api/)
+- [Box Authorize Authorization Domain Restrictions for Collaborations API](https://apis.io/collections/box/open-box-domain-restrictions-for-collaborations-api/)
+- [Box Authorize Authorization Domain Restrictions (User Exemptions) API](https://apis.io/collections/box/open-box-domain-restrictions-user-exemptions-api/)
+- [Box Authorize Authorization Downloads API](https://apis.io/collections/box/open-box-downloads-api/)
+- [Box Authorize Authorization Email Aliases API](https://apis.io/collections/box/open-box-email-aliases-api/)
+- [Box Authorize Authorization Enterprises API](https://apis.io/collections/box/open-box-enterprises-api/)
+- [Box Authorize Authorization Events API](https://apis.io/collections/box/open-box-events-api/)
+- [Box Authorize Authorization File Requests API](https://apis.io/collections/box/open-box-file-requests-api/)
+- [Box Authorize Authorization File Version Legal Holds API](https://apis.io/collections/box/open-box-file-version-legal-holds-api/)
+- [Box Authorize Authorization File Version Retentions API](https://apis.io/collections/box/open-box-file-version-retentions-api/)
+- [Box Authorize Authorization File Versions API](https://apis.io/collections/box/open-box-file-versions-api/)
+- [Box Authorize Authorization Files API](https://apis.io/collections/box/open-box-files-api/)
+- [Box Authorize Authorization Folder Locks API](https://apis.io/collections/box/open-box-folder-locks-api/)
+- [Box Authorize Authorization Folders API](https://apis.io/collections/box/open-box-folders-api/)
+- …and 137 more published on APIs.io
 
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
+#### Governance rules (2)
 
-#### Properties
+Spectral rulesets for the provider's contracts.
 
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/oauth2-openapi-original.yml)
+- [Box — jsonschema rules](https://apis.io/rules/box/box-jsonschema-spectral-rules/)
+- [Box API Rules](https://apis.io/rules/box/box-spectral-rules/)
 
-### Box Files API
-Needs a description
+#### Security (2)
 
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
+Authentication, trust centre, and vulnerability disclosure.
 
-#### Properties
+- [Box Authentication](https://apis.io/security/box/box-authentication/)
+- [Box Domain Security](https://apis.io/security/box/box-domain-security/)
 
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/files-openapi-original.yml)
+#### OAuth scopes (1)
 
-### Box File Requests API
-Needs a description
+The permissions the API asks for.
 
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
+- [Box Scopes](https://apis.io/scopes/box/box-scopes/)
 
-#### Properties
+#### Plans and pricing (1)
 
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/file-requests-openapi-original.yml)
+Published plans, tiers and prices.
 
-### Box Folders API
-Needs a description
+- [Box Plans Pricing](https://apis.io/plans/box/box-plans-pricing/)
 
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
+#### Rate limits (1)
 
-#### Properties
+Published request limits.
 
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/folders-openapi-original.yml)
+- [Box Rate Limits](https://apis.io/rate-limits/box/box-rate-limits/)
 
-### Box Folder Locks API
-Needs a description
+#### FinOps (1)
 
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
+What the API costs to run, by operation.
 
-#### Properties
+- [Box Finops](https://apis.io/finops/box/box-finops/)
 
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/folder-locks-openapi-original.yml)
+## Where to find this API
 
-### Box Metadata Templates API
-Needs a description
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/metadata-templates-openapi-original.yml)
-
-### Box Metadata Cascade Policies API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/metadata-cascade-policies-openapi-original.yml)
-
-### Box Metadata Queries API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/metadata-queries-openapi-original.yml)
-
-### Box Comments API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/comments-openapi-original.yml)
-
-### Box Collaborations API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/collaborations-openapi-original.yml)
-
-### Box Search API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/search-openapi-original.yml)
-
-### Box Tasks API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/tasks-openapi-original.yml)
-
-### Box Task Assignments API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/task-assignments-openapi-original.yml)
-
-### Box Shared Items API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/shared-items-openapi-original.yml)
-
-### Box Shared Items#folders API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/shared-itemsfolders-openapi-original.yml)
-
-### Box Web Links API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/web-links-openapi-original.yml)
-
-### Box Shared Items#web Links API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/shared-itemsweb-links-openapi-original.yml)
-
-### Box Users API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/users-openapi-original.yml)
-
-### Box Invites API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/invites-openapi-original.yml)
-
-### Box Groups API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/groups-openapi-original.yml)
-
-### Box Group Memberships API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/group-memberships-openapi-original.yml)
-
-### Box Webhooks API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/webhooks-openapi-original.yml)
-
-### Box Skill Invocations API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/skill-invocations-openapi-original.yml)
-
-### Box Events API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/events-openapi-original.yml)
-
-### Box Collections API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/collections-openapi-original.yml)
-
-### Box Recent Items API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/recent-items-openapi-original.yml)
-
-### Box Retention Policies API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/retention-policies-openapi-original.yml)
-
-### Box Retention Policy Assignments API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/retention-policy-assignments-openapi-original.yml)
-
-### Box Legal Hold Policies API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/legal-hold-policies-openapi-original.yml)
-
-### Box Legal Hold Policy Assignments API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/legal-hold-policy-assignments-openapi-original.yml)
-
-### Box File Version Retentions API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/file-version-retentions-openapi-original.yml)
-
-### Box File Version Legal Holds API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/file-version-legal-holds-openapi-original.yml)
-
-### Box Shield Information Barriers API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/shield-information-barriers-openapi-original.yml)
-
-### Box Shield Information Barrier Reports API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/shield-information-barrier-reports-openapi-original.yml)
-
-### Box Shield Information Barrier Segments API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/shield-information-barrier-segments-openapi-original.yml)
-
-### Box Shield Information Barrier Segment Members API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/shield-information-barrier-segment-members-openapi-original.yml)
-
-### Box Shield Information Barrier Segment Restrictions API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapishield-information-barrier-segment-restrictions-openapi-original.yml)
-
-### Box Device Pinners API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/device-pinners-openapi-original.yml)
-
-### Box Enterprises API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/enterprises-openapi-original.yml)
-
-### Box Terms Of Services API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/terms-of-services-openapi-original.yml)
-
-### Box Terms Of Service User Statuses API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/terms-of-service-user-statuses-openapi-original.yml)
-
-### Box Collaboration Whitelist Entries API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/collaboration-whitelist-entries-openapi-original.yml)
-
-### Box Collaboration Whitelist Exempt Targets API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/collaboration-whitelist-exempt-targets-openapi-original.yml)
-
-### Box Storage Policies API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/storage-policies-openapi-original.yml)
-
-### Box Storage Policy Assignments API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/storage-policy-assignments-openapi-original.yml)
-
-### Box Zip Downloads API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/zip-downloads-openapi-original.yml)
-
-### Box Sign Requests API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/sign-requests-openapi-original.yml)
-
-### Box Workflows API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/workflows-openapi-original.yml)
-
-### Box Sign Templates API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/sign-templates-openapi-original.yml)
-
-### Box Integration Mappings API
-Needs a description
-
-**Human URL:** [https://developer.box.com/](https://developer.box.com/)
-
-#### Properties
-
-- [Documentation](https://developer.box.com/)
-- [OpenAPI](openapi/integration-mappings-openapi-original.yml)
-
-## Common Properties
-
-- [Blog](https://medium.com/box-developer-blog)
-- [Newsletter](https://developer.box.com/newsletter/)
-- [Change Log](https://developer.box.com/changelog/)
-- [Samples](https://github.com/box/samples)
-- [Forum](https://support.box.com/hc/en-us/community/topics/360001932973-Platform-and-Developer-Forum)
-- [Status](https://status.box.com/)
-- [Feedback](https://pulse.box.com/forums/909778-product-feedback?category_id=330838)
-- [Login](https://account.box.com/login)
+- [Website](https://www.box.com/)
 - [Pricing](https://www.box.com/pricing)
-- [Node SDK](https://github.com/box/box-node-sdk)
-- [Java SDK](https://github.com/box/box-java-sdk)
-- [Python SDK](https://github.com/box/box-python-sdk)
-- [.NET SDK](https://github.com/box/box-windows-sdk-v2)
-- [iOS Content SDK](https://github.com/box/box-ios-sdk)
-- [CLI](https://github.com/box/boxcli)
-- [Developer Portal](https://developer.box.com/)
 - [Support](https://support.box.com/)
-- [Community](https://community.box.com/)
-- [Terms of Service](https://www.box.com/legal/termsofservice)
-- [Privacy Policy](https://www.box.com/legal/privacypolicy)
-- [Sign Up](https://account.box.com/signup)
-- [GitHub Organization](https://github.com/box)
-- [Postman Collection](https://www.postman.com/box)
+- [Changelog](https://developer.box.com/changelog/)
+- [Blog](https://medium.com/box-developer-blog)
+- [Terms of service](https://www.box.com/legal/termsofservice)
+- [Privacy policy](https://www.box.com/legal/privacypolicy)
+- [GitHub](https://github.com/box)
+- [Status](https://status.box.com/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** API Evangelist
+**Kin Score 58.7** — strong · rubric 0.25.0 · scored 2026-10-23
 
-**Email:** info@apievangelist.com
-**FN:** Box Platform Team
+| Facet | Score |
+|---|---|
+| Discoverability | 68.3 |
+| Contract quality | 58.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 44.7 |
+| Developer ergonomics | 63.6 |
+| Access clarity | 52.6 |
 
-**Email:** developers@box.com
+**Agent readiness 57.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/box/](https://apis.io/providers/box/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Box: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/box/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
