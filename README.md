@@ -72,7 +72,7 @@ Box is a cloud content management and file sharing service for businesses. Box p
 
 Everything profiled for Box is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/box/](https://apis.io/providers/box/)** — or go straight to one of the APIs or properties below.
 
-### APIs (68)
+### APIs (73)
 
 - [Box Authorization API](https://apis.io/apis/box/box-authorization-api/) — A set of endpoints used to manage user authorization process.
 - [Box Classifications API](https://apis.io/apis/box/box-classifications-api/) — Classification labels are used for content that is sensitive or under security restrictions.
@@ -118,8 +118,6 @@ Everything profiled for Box is published on APIs.io rather than in this reposito
 - [Box Shield Information Barrier Segment Restrictions API](https://apis.io/apis/box/box-shield-information-barrier-segment-restrictions-api/) — Shield information barrier segment restriction is an access restriction based on the content (file or folder) owner.
 - [Box Shield Information Barrier Segments API](https://apis.io/apis/box/box-shield-information-barrier-segments-api/) — Shield information barrier segment represents a defined group of users. A user can be a member of only one segment, which makes segments different from groups.
 - [Box Shield Information Barriers API](https://apis.io/apis/box/box-shield-information-barriers-api/) — Shield information barrier in Box defines an ethical wall. An ethical wall is a mechanism that prevents exchanges or communication that could lead to…
-- [Box Sign Requests API](https://apis.io/apis/box/box-sign-requests-api/) — Sign requests are used to submit a file for signature.
-- [Box Sign Templates API](https://apis.io/apis/box/box-sign-templates-api/) — Sign templates allow you to use a predefined Box Sign template when creating a sign request. The template includes placeholders that are automatically…
 - [Box Skills API](https://apis.io/apis/box/box-skills-api/) — Box Skills are designed to allow custom processing of files uploaded to Box, with the intent of enhancing the underlying metadata of the file.
 - [Box Standard and Zones Storage Policies API](https://apis.io/apis/box/box-standard-and-zones-storage-policies-api/) — Storage policy assignment represents the storage zone for items in a given enterprise.
 - [Box Standard and Zones Storage Policy Assignments API](https://apis.io/apis/box/box-standard-and-zones-storage-policy-assignments-api/) — Storage policy assignment represents the relation between storage zone and the assigned item (for example a file stored in a specific zone).
@@ -142,16 +140,17 @@ Everything profiled for Box is published on APIs.io rather than in this reposito
 - [Box Webhooks API](https://apis.io/apis/box/box-webhooks-api/) — Webhooks allow you to monitor Box content for events, and receive notifications to a URL of your choice when they occur. For example, a workflow may include…
 - [Box Workflows API](https://apis.io/apis/box/box-workflows-api/) — Box Relay Workflows are objects that represent a named collection of flows.
 - [Box Zip Downloads API](https://apis.io/apis/box/box-zip-downloads-api/) — Zip downloads represent a successful request to create a ZIP archive with files and folders.
+- [Box AI API](https://apis.io/apis/box/box-ai-api/) — A set of endpoints used to interact with supported LLMs.
+- [Box AI Studio API](https://apis.io/apis/box/box-ai-studio-api/) — A set of endpoints used to interact with AI Studio.
+- [Box App item associations API](https://apis.io/apis/box/box-app-item-associations-api/) — The App item associations API from Box — 2 operation(s) for app item associations.
+- [Box Box Sign requests API](https://apis.io/apis/box/box-box-sign-requests-api/) — Box Sign requests are used to submit a file for signature.
+- [Box Box Sign templates API](https://apis.io/apis/box/box-box-sign-templates-api/) — Sign templates allow you to use a predefined Box Sign template when creating a signature request. The template includes placeholders that are automatically…
+- [Box Metadata taxonomies API](https://apis.io/apis/box/box-metadata-taxonomies-api/) — A metadata taxonomy is a hierarchical classification system that helps organize and manage metadata within an enterprise.
+- [Box Shared links (App Items) API](https://apis.io/apis/box/box-shared-links-app-items-api/) — URLs generated for app items stored in Box, which provide direct, read-only access to the resource.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/box/](https://apis.io/graphqls/box/box-graphql/)
 
 #### MCP servers (2)
 
@@ -166,20 +165,27 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Box Agentic Access](https://apis.io/agentic-access/box/box-agentic-access/)
 
-#### JSON Schema (197)
+#### JSON Schema (288)
 
 The data models the API reads and writes.
 
+- [Access token](https://apis.io/schemas/box/box-access-token/)
 - [Access token](https://apis.io/schemas/box/box-accesstoken/)
 - [Classification](https://apis.io/schemas/box/box-classification/)
+- [Classification Template](https://apis.io/schemas/box/box-classification-template/)
 - [Classification Template](https://apis.io/schemas/box/box-classificationtemplate/)
 - [Client error](https://apis.io/schemas/box/box-clienterror/)
 - [Collaboration](https://apis.io/schemas/box/box-collaboration/)
+- [Allowed collaboration domains](https://apis.io/schemas/box/box-collaboration-allowlist-entries/)
+- [Allowed collaboration domain](https://apis.io/schemas/box/box-collaboration-allowlist-entry/)
+- [Allowed collaboration domains user exemption](https://apis.io/schemas/box/box-collaboration-allowlist-exempt-target/)
+- [Allowed collaboration domains user exemptions](https://apis.io/schemas/box/box-collaboration-allowlist-exempt-targets/)
 - [Allowed collaboration domains](https://apis.io/schemas/box/box-collaborationallowlistentries/)
 - [Allowed collaboration domain](https://apis.io/schemas/box/box-collaborationallowlistentry/)
 - [Allowed collaboration domains user exemption](https://apis.io/schemas/box/box-collaborationallowlistexempttarget/)
 - [Allowed collaboration domains user exemptions](https://apis.io/schemas/box/box-collaborationallowlistexempttargets/)
 - [Collaborations](https://apis.io/schemas/box/box-collaborations/)
+- [Collaborations](https://apis.io/schemas/box/box-collaborations-offset-paginated/)
 - [Collection](https://apis.io/schemas/box/box-collection/)
 - [Collections](https://apis.io/schemas/box/box-collections/)
 - [Comment](https://apis.io/schemas/box/box-comment/)
@@ -187,21 +193,20 @@ The data models the API reads and writes.
 - [Comment (Full)](https://apis.io/schemas/box/box-comment-full/)
 - [Comments](https://apis.io/schemas/box/box-comments/)
 - [Conflict error](https://apis.io/schemas/box/box-conflicterror/)
-- [Device pinner](https://apis.io/schemas/box/box-devicepinner/)
-- [Device pinners](https://apis.io/schemas/box/box-devicepinners/)
-- [Email alias](https://apis.io/schemas/box/box-emailalias/)
-- [Email aliases](https://apis.io/schemas/box/box-emailaliases/)
-- [Enterprise (Base)](https://apis.io/schemas/box/box-enterprise-base/)
-- [Event](https://apis.io/schemas/box/box-event/)
-- [Events](https://apis.io/schemas/box/box-events/)
-- [Event source](https://apis.io/schemas/box/box-eventsource/)
-- …and 172 more published on APIs.io
+- [Device pinner](https://apis.io/schemas/box/box-device-pinner/)
+- …and 263 more published on APIs.io
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
 - [Box Structure](https://apis.io/json-structure/box/box-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Box Context](https://apis.io/jsonld/box/box-context/)
 
 #### Vocabulary (1)
 
@@ -258,11 +263,43 @@ Postman and Open Collection request collections.
 - [Box Authorize Authorization Folders API](https://apis.io/collections/box/open-box-folders-api/)
 - …and 137 more published on APIs.io
 
-#### Governance rules (2)
+#### Overlays (74)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Box Ai Api Phrasing Overlay](https://apis.io/overlays/box/box-ai-api-phrasing-overlay/)
+- [Box Ai Studio Api Phrasing Overlay](https://apis.io/overlays/box/box-ai-studio-api-phrasing-overlay/)
+- [Box App Item Associations Api Phrasing Overlay](https://apis.io/overlays/box/box-app-item-associations-api-phrasing-overlay/)
+- [Box Authorization Api Certification Overlay](https://apis.io/overlays/box/box-authorization-api-certification-overlay/)
+- [Box Authorization Api Phrasing Overlay](https://apis.io/overlays/box/box-authorization-api-phrasing-overlay/)
+- [Box Box Sign Requests Api Phrasing Overlay](https://apis.io/overlays/box/box-box-sign-requests-api-phrasing-overlay/)
+- [Box Box Sign Templates Api Phrasing Overlay](https://apis.io/overlays/box/box-box-sign-templates-api-phrasing-overlay/)
+- [Box Classifications Api Phrasing Overlay](https://apis.io/overlays/box/box-classifications-api-phrasing-overlay/)
+- [Box Classifications On Files Api Phrasing Overlay](https://apis.io/overlays/box/box-classifications-on-files-api-phrasing-overlay/)
+- [Box Classifications On Folders Api Phrasing Overlay](https://apis.io/overlays/box/box-classifications-on-folders-api-phrasing-overlay/)
+- [Box Collaborations Api Phrasing Overlay](https://apis.io/overlays/box/box-collaborations-api-phrasing-overlay/)
+- [Box Collaborations List Api Phrasing Overlay](https://apis.io/overlays/box/box-collaborations-list-api-phrasing-overlay/)
+- [Box Collections Api Phrasing Overlay](https://apis.io/overlays/box/box-collections-api-phrasing-overlay/)
+- [Box Comments Api Phrasing Overlay](https://apis.io/overlays/box/box-comments-api-phrasing-overlay/)
+- [Box Device Pinners Api Phrasing Overlay](https://apis.io/overlays/box/box-device-pinners-api-phrasing-overlay/)
+- [Box Domain Restrictions For Collaborations Api Phrasing Overlay](https://apis.io/overlays/box/box-domain-restrictions-for-collaborations-api-phrasing-overlay/)
+- [Box Domain Restrictions User Exemptions Api Phrasing Overlay](https://apis.io/overlays/box/box-domain-restrictions-user-exemptions-api-phrasing-overlay/)
+- [Box Downloads Api Phrasing Overlay](https://apis.io/overlays/box/box-downloads-api-phrasing-overlay/)
+- [Box Email Aliases Api Phrasing Overlay](https://apis.io/overlays/box/box-email-aliases-api-phrasing-overlay/)
+- [Box Events Api Phrasing Overlay](https://apis.io/overlays/box/box-events-api-phrasing-overlay/)
+- [Box File Requests Api Phrasing Overlay](https://apis.io/overlays/box/box-file-requests-api-phrasing-overlay/)
+- [Box File Version Legal Holds Api Phrasing Overlay](https://apis.io/overlays/box/box-file-version-legal-holds-api-phrasing-overlay/)
+- [Box File Version Retentions Api Phrasing Overlay](https://apis.io/overlays/box/box-file-version-retentions-api-phrasing-overlay/)
+- [Box File Versions Api Phrasing Overlay](https://apis.io/overlays/box/box-file-versions-api-phrasing-overlay/)
+- [Box Files Api Phrasing Overlay](https://apis.io/overlays/box/box-files-api-phrasing-overlay/)
+- …and 49 more published on APIs.io
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Box — jsonschema rules](https://apis.io/rules/box/box-jsonschema-spectral-rules/)
+- [Box API Rules](https://apis.io/rules/box/box-rules/)
 - [Box API Rules](https://apis.io/rules/box/box-spectral-rules/)
 
 #### Security (2)
@@ -278,11 +315,12 @@ The permissions the API asks for.
 
 - [Box Scopes](https://apis.io/scopes/box/box-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Box Plans Pricing](https://apis.io/plans/box/box-plans-pricing/)
+- [Box Price Estimates](https://apis.io/plans/box/box-price-estimates/)
 
 #### Rate limits (1)
 
@@ -301,10 +339,13 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.box.com/)
+- [Getting started](https://developer.box.com/guides/cli/quick-start/build-commands-help)
+- [API reference](https://developer.box.com/reference)
 - [Pricing](https://www.box.com/pricing)
 - [Support](https://support.box.com/)
 - [Changelog](https://developer.box.com/changelog/)
 - [Blog](https://medium.com/box-developer-blog)
+- [Trust centre](https://www.box.com/trust)
 - [Terms of service](https://www.box.com/legal/termsofservice)
 - [Privacy policy](https://www.box.com/legal/privacypolicy)
 - [GitHub](https://github.com/box)
