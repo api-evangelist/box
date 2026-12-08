@@ -165,12 +165,22 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Box Agentic Access](https://apis.io/agentic-access/box/box-agentic-access/)
 
-#### JSON Schema (288)
+#### JSON Schema (317)
 
 The data models the API reads and writes.
 
 - [Access token](https://apis.io/schemas/box/box-access-token/)
 - [Access token](https://apis.io/schemas/box/box-accesstoken/)
+- [AI ask request](https://apis.io/schemas/box/box-ai-ask/)
+- [AI metadata freeform extraction request](https://apis.io/schemas/box/box-ai-extract/)
+- [AI Extract Structured Request](https://apis.io/schemas/box/box-ai-extract-structured/)
+- [AI extract structured response](https://apis.io/schemas/box/box-ai-extract-structured-response/)
+- [AI agents list](https://apis.io/schemas/box/box-ai-multiple-agent-response/)
+- [AI response](https://apis.io/schemas/box/box-ai-response/)
+- [AI agent (Full)](https://apis.io/schemas/box/box-ai-single-agent-response-full/)
+- [AI text gen request](https://apis.io/schemas/box/box-ai-text-gen/)
+- [App item](https://apis.io/schemas/box/box-app-item/)
+- [App item associations](https://apis.io/schemas/box/box-app-item-associations/)
 - [Classification](https://apis.io/schemas/box/box-classification/)
 - [Classification Template](https://apis.io/schemas/box/box-classification-template/)
 - [Classification Template](https://apis.io/schemas/box/box-classificationtemplate/)
@@ -184,17 +194,7 @@ The data models the API reads and writes.
 - [Allowed collaboration domain](https://apis.io/schemas/box/box-collaborationallowlistentry/)
 - [Allowed collaboration domains user exemption](https://apis.io/schemas/box/box-collaborationallowlistexempttarget/)
 - [Allowed collaboration domains user exemptions](https://apis.io/schemas/box/box-collaborationallowlistexempttargets/)
-- [Collaborations](https://apis.io/schemas/box/box-collaborations/)
-- [Collaborations](https://apis.io/schemas/box/box-collaborations-offset-paginated/)
-- [Collection](https://apis.io/schemas/box/box-collection/)
-- [Collections](https://apis.io/schemas/box/box-collections/)
-- [Comment](https://apis.io/schemas/box/box-comment/)
-- [Comment (Base)](https://apis.io/schemas/box/box-comment-base/)
-- [Comment (Full)](https://apis.io/schemas/box/box-comment-full/)
-- [Comments](https://apis.io/schemas/box/box-comments/)
-- [Conflict error](https://apis.io/schemas/box/box-conflicterror/)
-- [Device pinner](https://apis.io/schemas/box/box-device-pinner/)
-- …and 263 more published on APIs.io
+- …and 292 more published on APIs.io
 
 #### JSON Structure (1)
 
@@ -353,18 +353,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 58.7** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 63.0** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
-| Contract quality | 58.9 |
+| Contract quality | 61.2 |
 | Contract governance | 13.6 |
-| Operational transparency | 44.7 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 63.6 |
-| Access clarity | 52.6 |
+| Access clarity | 78.7 |
 
-**Agent readiness 57.4** — agent-ready (gated down from agent-native)
+**Agent readiness 56.6** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -389,8 +389,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/box/](https://apis.io/providers/box/).
 
